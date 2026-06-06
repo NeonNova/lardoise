@@ -32,7 +32,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${cormorant.variable} ${inter.variable} ${caveat.variable} h-full antialiased`}
+      className={`${cormorant.variable} ${inter.variable} ${caveat.variable} h-full`}
     >
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
