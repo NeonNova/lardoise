@@ -6,7 +6,7 @@ function Stat({ label, value }: { label: string; value: string | number }) {
   return (
     <div className="flex flex-col gap-1">
       <span className="font-body text-xs tracking-widest uppercase text-muted">{label}</span>
-      <span className="font-display text-2xl text-ink">{value}</span>
+      <span className="font-display text-2xl text-ink capitalize">{value}</span>
     </div>
   );
 }

@@ -9,9 +9,9 @@ export function RecipeSkills({ skills, techniques }: Props) {
             Skills Learned
           </h2>
           <ul className="flex flex-wrap gap-2">
-            {skills.map((skill) => (
+            {skills.map((skill, i) => (
               <li
-                key={skill}
+                key={`${i}-${skill}`}
                 className="font-body text-sm px-3 py-1 border border-accent/40 text-accent rounded-sm"
               >
                 {skill}
@@ -24,9 +24,9 @@ export function RecipeSkills({ skills, techniques }: Props) {
             Techniques
           </h2>
           <ul className="flex flex-wrap gap-2">
-            {techniques.map((technique) => (
+            {techniques.map((technique, i) => (
               <li
-                key={technique}
+                key={`${i}-${technique}`}
                 className="font-body text-sm px-3 py-1 border border-ink/20 text-muted rounded-sm"
               >
                 {technique}
