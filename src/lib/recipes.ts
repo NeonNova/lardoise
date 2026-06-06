@@ -33,3 +33,11 @@ export function getAllRecipes(): Recipe[] {
       return a.week - b.week;
     });
 }
+
+export function getRecipesByPhase(phase: number): Recipe[] {
+  return getAllRecipes().filter((r) => r.phase === phase);
+}
+
+export function getRecipesBySession(session: number): Recipe[] {
+  return getAllRecipes().filter((r) => r.week === session);
+}
