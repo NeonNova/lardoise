@@ -17,7 +17,7 @@ export default async function RecipePage({ params }: Props) {
   const { slug } = await params;
   const recipe = getRecipeBySlug(slug);
 
-  if (!recipe) notFound();
+  if (!recipe) return notFound();
 
   return (
     <article className="min-h-screen bg-background">
@@ -28,7 +28,6 @@ export default async function RecipePage({ params }: Props) {
       <div className="max-w-3xl mx-auto px-6 py-12">
         <div className="prose prose-stone prose-lg max-w-none
           prose-headings:font-display prose-headings:font-light
-          prose-h2:not-italic prose-h3:not-italic
           prose-p:font-body prose-p:text-ink/80 prose-p:leading-relaxed
           prose-strong:text-ink prose-strong:font-medium
           prose-li:font-body prose-li:text-ink/80
